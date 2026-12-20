@@ -1,0 +1,11 @@
+*.csv
+__pycache__/
+.venv/
+.streamlit/secrets.toml
+
+*.zip
+.env*
+*.parquet
+*.xlsx
+*.joblib
+*.pkl
